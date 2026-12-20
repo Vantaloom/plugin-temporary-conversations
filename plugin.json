@@ -1,0 +1,21 @@
+{
+  "id": "builtin.temporary-conversations",
+  "name": "临时会话清理",
+  "version": "3.0.1",
+  "category": "builtin",
+  "locked": false,
+  "defaultEnabled": true,
+  "wakeOnBoot": true,
+  "inject": [
+    "conversations"
+  ],
+  "optionalInject": [
+    "acp-host"
+  ],
+  "routes": [
+    "/vantaloom.plugins.temporary_conversations.v1.TemporaryConversationsService/"
+  ],
+  "provides": [
+    "temporary-conversations"
+  ]
+}
